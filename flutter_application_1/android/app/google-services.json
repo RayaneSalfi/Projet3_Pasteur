@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "521839310048",
+    "project_id": "instestin",
+    "storage_bucket": "instestin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:521839310048:android:94c52d0f0a22eb71244c85",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqao-JTEiFZv6foBosR40U1jkHML9ghzQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
